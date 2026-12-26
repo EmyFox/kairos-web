@@ -1,0 +1,23 @@
+/* Estilos locales al isotipo. No modificar los tokens globales de Kairos.
+ * --k-* conserva la paleta del prisma K; --c-* conserva la del cubo original.
+ * tone-light / tone-dark fuerzan el tema; auto sigue el ancestro .dark.
+ * --morph se actualiza únicamente durante el giro y la transformación.
+ * No añadir outlines, bordes, sombras ni strokes a las caras: pueden crear rayitas.
+ */
+.kairos-prism,.kairos-prism.tone-light {
+  --k-front:#E99A44;--k-top:#FFD49A;--k-left:#B45C25;--k-right:#B45C25;--k-bottom:#8C451D;--k-back:#CF7833;--k-slope-up:#F8BB76;--k-slope-down:#C77536;
+  --c-top:#ffdca8;--c-front:#ff9e38;--c-right:#c05e00;--c-back:#e87800;--c-left:#ff9100;--c-bottom:#994a00;
+}
+.dark .kairos-prism:not(.tone-light),.kairos-prism.tone-dark {
+  --k-front:#A99BC3;--k-top:#DFD3F0;--k-left:#655779;--k-right:#655779;--k-bottom:#4C405D;--k-back:#8D7BA7;--k-slope-up:#C9B9E1;--k-slope-down:#85749E;
+  --c-top:#C8BAD8;--c-front:#87789F;--c-right:#66577B;--c-back:#756987;--c-left:#70627F;--c-bottom:#594E69;
+}
+/* Escena 3D: no aplanar con overflow:hidden, filter u opacity en estos nodos. */
+.kairos-prism{display:inline-flex;flex:none;user-select:none;vertical-align:middle;--morph:0%}
+.kairos-prism__camera{position:relative;width:100%;height:100%;display:grid;place-items:center;transform-style:preserve-3d}
+.kairos-prism__rotor{position:relative;transform-style:preserve-3d}
+.kairos-prism__face{position:absolute;display:block;backface-visibility:hidden;-webkit-backface-visibility:hidden;pointer-events:none;background:var(--face-k);background:color-mix(in srgb,var(--face-k),var(--face-c) var(--morph))}
+/* El cubo final utiliza los colores originales sin interpolación. */
+.kairos-prism[data-shape='cube'][data-animating='false'] .kairos-prism__face{background:var(--face-c)}
+.kairos-prism__edge{transform-origin:0 0}
+

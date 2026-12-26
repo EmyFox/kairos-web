@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 512 512"
+     width="512"
+     height="512"
+     role="img"
+     aria-labelledby="title desc">
+  <title id="title">Isotipo de cubo isométrico</title>
+  <desc id="desc">Cubo isométrico estático con cara superior clara y dos caras laterales púrpura.</desc>
+
+  <!-- Fondo transparente -->
+
+  <!-- Cara superior -->
+  <polygon
+    points="256,72 410,162 256,252 102,162"
+    fill="#C8BAD8"/>
+
+  <!-- Cara izquierda -->
+  <polygon
+    points="102,162 256,252 256,432 102,342"
+    fill="#87789F"/>
+
+  <!-- Cara derecha -->
+  <polygon
+    points="256,252 410,162 410,342 256,432"
+    fill="#66577B"/>
+</svg>

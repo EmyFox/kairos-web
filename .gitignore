@@ -1,0 +1,21 @@
+# Dependencias y compilados
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Variables de entorno locales
+.env
+.env.local
+.env.*.local
+
+# Logs y archivos del sistema
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp

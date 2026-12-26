@@ -1,0 +1,769 @@
+﻿@import '@fontsource/plus-jakarta-sans/400.css';
+@import '@fontsource/plus-jakarta-sans/500.css';
+@import '@fontsource/plus-jakarta-sans/600.css';
+@import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/space-grotesk/500.css';
+@import '@fontsource/space-grotesk/700.css';
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant content-dark (&:where(.content-theme.dark, .content-theme.dark *));
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+  /* Motion */
+  --ease-emphasized: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 240ms;
+  --duration-slow: 360ms;
+
+  /* Sombras */
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --shadow-popover: 0 16px 40px rgba(0, 0, 0, 0.16);
+  --shadow-fab: 0 10px 28px rgba(0, 0, 0, 0.18);
+
+  /* Radios */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-xl: 16px;
+
+  /* Claro */
+  --color-canvas: #faf6f0;
+  --color-surface: #ffffff;
+  --color-surface2: #f4eee4;
+  --color-line: #e9e0d0;
+  --color-ink: #241c14;
+
+  /* Tokens semánticos (Canvas, trabajo) */
+  --color-canvas-red: #d6402f;
+  --color-canvas-red-ink: #c83a2b;
+  --color-canvas-rose: #ff9a8c;
+  --color-work-amber: #fbbf24;
+  --color-work-amber-ink: #78350f;
+
+  /* Oscuro · Catppuccin Frappé (oscuro suave) */
+  --color-canvas-dark: #303446; /* base */
+  --color-surface-dark: #414559; /* surface0 */
+  --color-surface2-dark: #51576d; /* surface1 */
+  --color-line-dark: #626880; /* surface2 */
+  --color-ink-dark: #c6d0f5; /* text */
+  --color-ink-dim-dark: #a5adce; /* subtext0 */
+
+  /* Acentos Catppuccin Frappé */
+  --color-rosewater: #f2d5cf;
+  --color-flamingo: #eebebe;
+  --color-pink: #f4b8e4;
+  --color-mauve: #ca9ee6;
+  --color-red: #e78284;
+  --color-maroon: #ea999c;
+  --color-peach: #ef9f76;
+  --color-yellow: #e5c890;
+  --color-green: #a6d189;
+  --color-teal: #81c8be;
+  --color-sky: #99d1db;
+  --color-sapphire: #85c1dc;
+  --color-blue: #8caaee;
+  --color-lavender: #babbf1;
+
+  /* Marca (Anáhuac naranja) */
+  --color-brand-50: #fff8ed;
+  --color-brand-100: #ffefd4;
+  --color-brand-200: #ffdca8;
+  --color-brand-300: #ffc271;
+  --color-brand-400: #ff9e38;
+  --color-brand-500: #ff9100;
+  --color-brand-600: #e87800;
+  --color-brand-700: #c05e00;
+  --color-brand-800: #994a00;
+  --color-brand-900: #7c3f00;
+  --color-brand-950: #3f2200;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scrollbar-gutter: stable;
+    scrollbar-color: #d4bfa7 transparent;
+    scrollbar-width: thin;
+  }
+
+  body {
+    @apply bg-canvas text-ink antialiased dark:bg-canvas-dark dark:text-ink-dark;
+    font-family: var(--font-sans);
+    min-width: min(320px, 100%);
+  }
+
+  .dark {
+    scrollbar-color: #6f7690 transparent;
+  }
+}
+
+/* Telón del muro de carga: opaco mientras se construye, transparente al caer. */
+.cubewall-bg { fill: var(--color-canvas); }
+.dark .cubewall-bg { fill: var(--color-canvas-dark); }
+
+/* Patrón decorativo del muro (fondo del catálogo): tenue, por tema. */
+.wallpat-top { fill: #f3c37e; }
+.wallpat-right { fill: #e2a866; }
+.wallpat-left { fill: #f9e7c8; }
+.dark .wallpat-top { fill: #5b6384; }
+.dark .wallpat-right { fill: #434a66; }
+.dark .wallpat-left { fill: #6d7494; }
+.wallpat-fade {
+  -webkit-mask-image: linear-gradient(to bottom, transparent, black 18%, black 70%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, black 18%, black 70%, transparent);
+}
+/* Mordisco de la ficha: visible en la esquina, se disuelve hacia arriba-izquierda. */
+.cubebite-fade {
+  -webkit-mask-image: linear-gradient(to top left, black 30%, transparent 92%);
+  mask-image: linear-gradient(to top left, black 30%, transparent 92%);
+}
+
+/* Reserva solo lo necesario para el índice flotante. Minimizado deja 84 px
+   (botón + aire); abierto reserva el panel completo. La vista previa se estira
+   o se ajusta con una transición suave. */
+@media (min-width: 1280px) {
+  body:has([data-page-outline]) .course-preview-column {
+    padding-right: 84px;
+    transition: padding-right 320ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  html.toc-expanded body:has([data-page-outline]) .course-preview-column {
+    padding-right: 252px;
+  }
+  /* En el inicio el resumen vive en el carril derecho: siempre reserva su ancho. */
+  body:has([data-home-rail]) .course-preview-column {
+    padding-right: 252px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .course-preview-column { transition: none; }
+}
+@media print {
+  .course-preview-column { padding-right: 0; }
+}
+
+/* Portada generada "Kairos": patrón institucional sin texto, legible en cualquier tarjeta. */
+.course-cover-kairos {
+  background:
+    radial-gradient(120% 95% at 12% 16%, rgba(255, 158, 56, 0.92) 0%, rgba(255, 158, 56, 0.3) 36%, rgba(255, 158, 56, 0) 60%),
+    radial-gradient(115% 105% at 88% 86%, rgba(124, 58, 237, 0.85) 0%, rgba(124, 58, 237, 0.3) 42%, rgba(124, 58, 237, 0) 68%),
+    linear-gradient(135deg, #1c2333 0%, #0f1520 100%);
+}
+.course-cover-kairos-glow {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.07), transparent 40%, rgba(0, 0, 0, 0.28));
+}
+
+/* Apagador global de animaciones (menú de perfil): todo salta al estado final. */
+html.cv-no-anim { scroll-behavior: auto !important; }
+.cv-no-anim *, .cv-no-anim *::before, .cv-no-anim *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+.login-grid {
+  background-image:
+    linear-gradient(rgba(193, 113, 22, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(193, 113, 22, 0.07) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: linear-gradient(to bottom right, black, transparent 72%);
+}
+
+/* --- Marco del contenido inyectado desde la API ---
+   Por defecto el HTML de Canvas se muestra como un "documento" claro
+   (no le afecta el tema). Solo con la clase .content-theme + .dark
+   (toggle de la barra superior) el documento adopta el tema oscuro. */
+.rich-frame {
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  background: #ffffff;
+  padding: 12px 16px;
+  @apply content-dark:border-line-dark content-dark:bg-surface-dark;
+}
+
+@media (min-width: 640px) {
+  .rich-frame {
+    padding: 20px 26px;
+  }
+}
+
+/* Vista previa de dispositivo (iPad/Teléfono): solo afecta al contenido de
+   Canvas (HTML importado y rúbrica); el UI propio queda a ancho completo. */
+.preview-compact .rich-frame {
+  padding: 4px 6px;
+}
+
+.preview-compact .rubric-card {
+  padding: 0.75rem 1rem;
+}
+
+/* --- Contenido rico inyectado desde Canvas --- */
+.rich-content {
+  font-size: calc(15px * var(--content-scale, 1));
+  @apply leading-relaxed text-ink;
+  overflow-wrap: break-word;
+  @apply content-dark:text-ink-dark;
+}
+
+.density-compact .uax-density-panel {
+  --density-row-padding: 0.375rem;
+}
+
+.density-compact .uax-density-row {
+  padding-top: 0.35rem !important;
+  padding-bottom: 0.35rem !important;
+  font-size: 0.78rem !important;
+}
+
+.density-compact .uax-density-card {
+  padding: 0.75rem !important;
+}
+
+.rich-content > *:first-child {
+  margin-top: 0;
+}
+
+.rich-content > *:last-child {
+  margin-bottom: 0;
+}
+
+.rich-content h1,
+.rich-content h2,
+.rich-content h3,
+.rich-content h4,
+.rich-content h5 {
+  @apply mt-6 mb-3 font-bold text-ink;
+  line-height: 1.3;
+  @apply content-dark:text-ink-dark;
+}
+
+.rich-content h1 {
+  @apply text-2xl;
+}
+
+.rich-content h2 {
+  @apply text-xl;
+}
+
+.rich-content h3 {
+  @apply text-lg;
+}
+
+.rich-content h4,
+.rich-content h5 {
+  @apply text-base;
+}
+
+.rich-content p {
+  @apply my-3;
+}
+
+.rich-content ul,
+.rich-content ol {
+  @apply my-3 pl-6;
+}
+
+.rich-content ul {
+  list-style: disc;
+}
+
+.rich-content ol {
+  list-style: decimal;
+}
+
+.rich-content ol[type="a"] {
+  list-style-type: lower-alpha;
+}
+
+.rich-content ol[type="A"] {
+  list-style-type: upper-alpha;
+}
+
+.rich-content ol[type="i"] {
+  list-style-type: lower-roman;
+}
+
+.rich-content ol[type="I"] {
+  list-style-type: upper-roman;
+}
+
+.rich-content li {
+  @apply my-1;
+}
+
+.rich-content a {
+  @apply text-brand-700 underline decoration-brand-300 underline-offset-2 hover:text-brand-600;
+  @apply content-dark:text-brand-400 content-dark:decoration-brand-700;
+}
+
+.rich-content img {
+  @apply h-auto max-w-full rounded-xl;
+}
+
+.rich-content iframe {
+  @apply max-w-full;
+}
+
+/* El HTML de Canvas puede traer anchos fijos. Conservar las anclas y
+   el margen de anotación, sin hacer desplazable la página completa. */
+@media (max-width: 639px) {
+  .rich-content :is(div, p, section, ul, ol, li) {
+    max-width: 100% !important;
+    overflow-wrap: anywhere;
+  }
+  .rich-content :is(ul, ol) { padding-inline-start: 16px !important; }
+  .rich-content div[style*="720px"][style*="405px"]:has(> iframe) {
+    height: auto !important;
+    aspect-ratio: 16/9;
+  }
+  .rich-content table { overflow-wrap: anywhere; }
+  .rich-frame .rich-content :is(td, th) { padding: 5px 3px; }
+}
+
+.rich-content blockquote {
+  @apply my-4 border-l-4 border-brand-300 pl-4 text-ink/80;
+  @apply content-dark:border-brand-700 content-dark:text-ink-dark/80;
+}
+
+.rich-content table {
+  @apply my-4 w-full border-collapse;
+}
+
+.rich-content th,
+.rich-content td {
+  @apply border border-line px-3 py-2 text-left align-top text-sm;
+  @apply content-dark:border-line-dark;
+}
+
+.rich-content th {
+  @apply bg-surface2 font-semibold;
+  @apply content-dark:bg-surface2-dark;
+}
+
+.rich-content .button {
+  @apply inline-flex cursor-pointer items-center justify-center rounded-full px-4 py-2 font-semibold no-underline;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes uax-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes uax-panel-in {
+  from { opacity: 0; transform: translateX(18px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes uax-rise-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes uax-dialog-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.uax-fade-in,
+.uax-dialog-overlay {
+  animation: uax-fade-in 180ms var(--ease-emphasized) both;
+}
+
+.uax-panel-in {
+  animation: uax-panel-in 280ms var(--ease-emphasized) both;
+}
+
+.uax-rise-in {
+  animation: uax-rise-in 320ms var(--ease-emphasized) both;
+}
+
+/* Entrada escalonada de las vistas de trabajo (Equipo, Checklist). */
+@keyframes team-rise-in {
+  from { opacity: 0; transform: translateY(var(--team-enter-y, 8px)); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.team-enter {
+  --team-enter-y: 8px;
+  animation: team-rise-in 300ms var(--ease-emphasized) both;
+}
+
+@media (max-width: 639px) {
+  .team-enter { --team-enter-y: 6px; }
+}
+
+.uax-dialog-content {
+  animation: uax-dialog-in 240ms var(--ease-emphasized) both;
+}
+
+/* Scrollbar uniforme: visible, cómoda y discreta en toda la aplicación. */
+::-webkit-scrollbar {
+  width: 11px;
+  height: 11px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  border: 3px solid transparent;
+  background: #d4bfa7;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #bd9e7c;
+  background-clip: padding-box;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #6f7690;
+  background-clip: padding-box;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #8b92aa;
+  background-clip: padding-box;
+}
+
+.uax-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #d4bfa7 transparent;
+}
+
+.dark .uax-scrollbar {
+  scrollbar-color: #6f7690 transparent;
+}
+
+.annotation-highlight {
+  outline: 3px solid #f59e0b;
+  outline-offset: 4px;
+  border-radius: 8px;
+  animation: annotation-pulse 2.2s ease;
+}
+
+.rich-content.annotation-selecting [data-annotation-eid],
+.annotation-surface.annotation-selecting [data-annotation-eid] {
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 150ms ease, outline-color 150ms ease;
+}
+
+.rich-content.annotation-selecting [data-annotation-eid]:hover,
+.annotation-surface.annotation-selecting [data-annotation-eid]:hover {
+  background: #fff7ed;
+  outline: 2px dashed #fb923c;
+  outline-offset: 4px;
+}
+
+/* Los documentos embebidos viven en otro contexto y no propagan el clic.
+   Durante la selección, el clic cae en su contenedor anotable. */
+.rich-content.annotation-selecting iframe,
+.rich-content.annotation-selecting video,
+.rich-content.annotation-selecting audio {
+  pointer-events: none;
+}
+
+.content-theme.dark .rich-content.annotation-selecting [data-annotation-eid]:hover,
+.content-theme.dark .annotation-surface.annotation-selecting [data-annotation-eid]:hover {
+  background: rgba(255, 145, 0, 0.08);
+  outline-color: #ff9e38;
+}
+
+.rich-content .has-annotation,
+.annotation-surface .has-annotation {
+  --annotation-accent: #94a3b8;
+  --annotation-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z'/%3E%3C/svg%3E");
+  border-radius: 6px;
+  box-shadow: inset 4px 0 0 var(--annotation-accent);
+}
+
+/* La insignia solo existe en bloques seguros; el resto conserva la barra. */
+.rich-content :where(p, h1, h2, h3, h4, h5, h6, li, blockquote, div, section, figure, ul, ol, table, pre).has-annotation,
+.annotation-surface :where(p, h1, h2, h3, h4, h5, h6, li, blockquote, div, section, figure, ul, ol, table, pre).has-annotation {
+  position: relative;
+}
+
+.rich-content .has-annotation::before,
+.annotation-surface .has-annotation::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 12px;
+  z-index: 4;
+  width: 26px;
+  height: 26px;
+  border: 2px solid #fff;
+  border-radius: 9px;
+  background-color: var(--annotation-accent);
+  background-image: var(--annotation-icon);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 16px 16px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
+  pointer-events: none;
+  transform: translate(-50%, 0);
+}
+
+/* Títulos cortos: centrada sí ajusta. */
+.rich-content :where(h1, h2, h3, h4, h5, h6).has-annotation::before,
+.annotation-surface :where(h1, h2, h3, h4, h5, h6).has-annotation::before {
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Sin insignia donde se rompe (reemplazados, tablas, listas completas, código): solo barra. */
+.rich-content :where(table, thead, tbody, tfoot, tr, td, th, ul, ol, pre, hr, img, iframe, video, audio).has-annotation::before,
+.annotation-surface :where(table, thead, tbody, tfoot, tr, td, th, ul, ol, pre, hr, img, iframe, video, audio).has-annotation::before {
+  content: none;
+}
+
+/* Compacta: adentro y chica, nunca recortada. */
+.preview-compact .rich-content .has-annotation::before,
+.preview-compact .annotation-surface .has-annotation::before {
+  left: 7px;
+  top: 7px;
+  width: 20px;
+  height: 20px;
+  border-radius: 7px;
+  background-size: 12px 12px;
+  transform: none;
+}
+.preview-compact .rich-content :where(h1, h2, h3, h4, h5, h6).has-annotation::before,
+.preview-compact .annotation-surface :where(h1, h2, h3, h4, h5, h6).has-annotation::before {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.rich-content .annotation-faltante,
+.annotation-surface .annotation-faltante {
+  --annotation-accent: #ef4444;
+  --annotation-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E");
+}
+.rich-content .annotation-pendiente,
+.rich-content .annotation-correccion,
+.annotation-surface .annotation-pendiente,
+.annotation-surface .annotation-correccion { --annotation-accent: #f59e0b; }
+.rich-content .annotation-pendiente,
+.annotation-surface .annotation-pendiente {
+  --annotation-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E");
+}
+.rich-content .annotation-correccion,
+.annotation-surface .annotation-correccion {
+  --annotation-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 7v5h-5M4 17v-5h5M18.4 9A7 7 0 0 0 6.2 6.2L4 9M20 15l-2.2 2.8A7 7 0 0 1 5.6 15'/%3E%3C/svg%3E");
+}
+.rich-content .annotation-en_trabajo,
+.annotation-surface .annotation-en_trabajo {
+  --annotation-accent: #3b82f6;
+  --annotation-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.4 2.4-3-3z'/%3E%3C/svg%3E");
+}
+.rich-content .annotation-completado,
+.annotation-surface .annotation-completado {
+  --annotation-accent: #10b981;
+  --annotation-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 4 4L19 6'/%3E%3C/svg%3E");
+}
+.rich-content .annotation-resuelto,
+.annotation-surface .annotation-resuelto {
+  --annotation-accent: #8b5cf6;
+  --annotation-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='m8 12 2.5 2.5L16 9'/%3E%3C/svg%3E");
+}
+
+@keyframes annotation-pulse {
+  0% { outline-color: #f59e0b; }
+  50% { outline-color: #f59e0b; }
+  100% { outline-color: transparent; }
+}
+
+.nav-label {
+  display: inline-block;
+  transition: transform 200ms ease-out, letter-spacing 200ms ease-out;
+}
+.group:hover .nav-label {
+  transform: translateX(2px);
+  letter-spacing: 0.01em;
+}
+.nav-link-underline {
+  position: relative;
+}
+.nav-link-underline::after {
+  content: '';
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 2px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.18;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 200ms ease-out;
+}
+.group:hover .nav-link-underline::after {
+  transform: scaleX(1);
+}
+.nav-active-rail {
+  position: relative;
+}
+.nav-active-rail::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 2px;
+  height: 1rem;
+  border-radius: 9999px;
+  background: currentColor;
+  opacity: 0;
+  transform: translateY(-50%);
+  transition: opacity 160ms ease-out;
+  pointer-events: none;
+}
+.nav-active-rail[aria-current='page']::before {
+  opacity: 0.72;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .nav-label,
+  .nav-link-underline::after,
+  .animate-pulse,
+  .animate-spin,
+  .animate-bounce {
+    animation: none !important;
+    transition: none !important;
+  }
+  .uax-fade-in,
+  .uax-panel-in,
+  .uax-rise-in,
+  .uax-dialog-overlay,
+  .uax-dialog-content {
+    animation: none !important;
+  }
+}
+/* Quiet page outline and side conversations share the reading margin. */
+body:has([data-block-conversation="true"]) [data-page-outline] { visibility: hidden; pointer-events: none; }
+[data-block-conversation="true"] { top: 5rem; bottom: auto; max-height: calc(100dvh - 7rem); background: var(--color-surface, #fff); border-radius: 12px; }
+.dark [data-block-conversation="true"] { background: var(--color-surface-dark, #202020); }
+.block-conversation { color: inherit; }
+.conversation-thread { padding: 12px 0; border-bottom: 1px solid rgb(128 128 128 / 14%); }
+.conversation-message { display: flex; gap: 10px; }
+.conversation-avatar { display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; flex-shrink: 0; border-radius: 50%; background: rgb(128 128 128 / 12%); font-size: 11px; font-weight: 600; }
+.conversation-reply { margin: 16px 0 0 13px; padding-left: 14px; border-left: 1px solid rgb(128 128 128 / 20%); }
+.conversation-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; color: inherit; }
+.conversation-actions button { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; opacity: .55; }
+.conversation-actions button:hover, .conversation-actions button:focus-visible { opacity: 1; }
+.conversation-actions button:disabled { opacity: .3; }
+.conversation-composer { margin-top: 16px; padding: 12px 0 4px; }
+.rich-content .annotation-comentario, .annotation-surface .annotation-comentario { box-shadow: inset 2px 0 0 rgb(180 150 80 / 35%); }
+.rich-content .annotation-comentario::before, .annotation-surface .annotation-comentario::before { display: none; }
+@media (max-width: 639px) {
+  [data-block-conversation="true"] { top: auto; bottom: 1rem; max-height: calc(85dvh - 1rem); }
+}
+
+/* Marca "en trabajo" en la ficha de materia. */
+@keyframes working-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.5), 0 1px 2px rgba(0, 0, 0, 0.12); }
+  50% { box-shadow: 0 0 0 5px rgba(251, 191, 36, 0), 0 1px 2px rgba(0, 0, 0, 0.12); }
+}
+@keyframes working-shine {
+  0%, 55% { transform: translateX(-130%); }
+  80%, 100% { transform: translateX(130%); }
+}
+@keyframes working-hammer {
+  0%, 100% { transform: rotate(0deg); }
+  15% { transform: rotate(-18deg); }
+  35% { transform: rotate(9deg); }
+  55% { transform: rotate(-6deg); }
+  75% { transform: rotate(3deg); }
+}
+.working-marker[data-active="true"] { animation: working-pulse 2.8s ease-in-out infinite; }
+.working-hammer {
+  transform-origin: 78% 82%;
+  animation: working-hammer 2.2s ease-in-out infinite;
+}
+.working-shine {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(110deg, transparent 20%, rgba(255, 255, 255, 0.55) 45%, transparent 70%);
+  transform: translateX(-130%);
+  animation: working-shine 3.6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .working-marker[data-active="true"], .working-shine, .working-hammer { animation: none !important; }
+  .working-shine { display: none; }
+}
+
+/* Checklist de integración: impresión fiel a la hoja del Excel. */
+@media print {
+  @page { size: A4 landscape; margin: 10mm; }
+  body.checklist-printing { background: #fff !important; }
+  body.checklist-printing .checklist-page { max-width: none !important; }
+  body.checklist-printing .checklist-sheet {
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #fff !important;
+    color: #111 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  body.checklist-printing .checklist-sheet *,
+  body.checklist-printing .checklist-sheet *::before,
+  body.checklist-printing .checklist-sheet *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+  body.checklist-printing .checklist-titlebar { background: #F79646 !important; }
+  body.checklist-printing .checklist-titlebar * { color: #111 !important; }
+  body.checklist-printing .checklist-meta { background: #FFF2CC !important; border-color: #e5d9a8 !important; }
+  body.checklist-printing .checklist-meta input,
+  body.checklist-printing .checklist-meta span { color: #3b3115 !important; }
+  body.checklist-printing .checklist-sheet p,
+  body.checklist-printing .checklist-sheet h2,
+  body.checklist-printing .checklist-sheet h3 { color: #111 !important; }
+  body.checklist-printing .checklist-table textarea::placeholder { color: transparent !important; }
+  body.checklist-printing input[type="date"]::-webkit-calendar-picker-indicator { display: none !important; }
+  body.checklist-printing input[type="date"][data-empty="true"]::-webkit-datetime-edit { color: transparent !important; }
+  body.checklist-printing .checklist-table { font-size: 9pt; background: #fff !important; }
+  body.checklist-printing .checklist-table th,
+  body.checklist-printing .checklist-table td { background: #fff !important; color: #111 !important; }
+  body.checklist-printing .checklist-table-head th { background: #D9D9D9 !important; color: #111 !important; }
+  body.checklist-printing .checklist-table textarea,
+  body.checklist-printing .checklist-table input {
+    background: #fff !important;
+    color: #111 !important;
+    border-color: #b9b9b9 !important;
+  }
+  body.checklist-printing .checklist-table select {
+    border-color: #b9b9b9 !important;
+    color: #111 !important;
+  }
+  body.checklist-printing .checklist-table select[data-status="pendiente"] { background: #FFEB9C !important; color: #7a5a00 !important; }
+  body.checklist-printing .checklist-table select[data-status="cumple"] { background: #C6EFCE !important; color: #1e6b34 !important; }
+  body.checklist-printing .checklist-table select[data-status="no_cumple"] { background: #FFC7CE !important; color: #9c1c2b !important; }
+  body.checklist-printing .checklist-table select[data-status="no_aplica"] { background: #EDEDED !important; color: #555 !important; }
+  body.checklist-printing .checklist-sheet textarea { resize: none; }
+  body.checklist-printing .checklist-sheet a { color: #111 !important; text-decoration: none !important; }
+  body.checklist-printing footer { display: none !important; }
+}

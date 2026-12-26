@@ -1,0 +1,2246 @@
+{
+  "roles": [
+    {
+      "key": "production_lead",
+      "name": "Dirección de producción",
+      "category": "Dirección y coordinación",
+      "description": "Define prioridades, aprueba entregables y destraba bloqueos de la célula.",
+      "color": "#7C3AED",
+      "icon": "crown",
+      "sort_order": 10
+    },
+    {
+      "key": "project_manager",
+      "name": "Gestión de proyectos",
+      "category": "Dirección y coordinación",
+      "description": "Da seguimiento a fechas, responsables, dependencias y estados de cada materia.",
+      "color": "#6D28D9",
+      "icon": "calendar",
+      "sort_order": 20
+    },
+    {
+      "key": "academic_coordinator",
+      "name": "Coordinación académica",
+      "category": "Dirección y coordinación",
+      "description": "Cuida la coherencia académica, los fines de aprendizaje y la calidad del contenido.",
+      "color": "#4C1D95",
+      "icon": "graduation",
+      "sort_order": 30
+    },
+    {
+      "key": "subject_expert",
+      "name": "Experto(a) de contenido",
+      "category": "Contenido académico",
+      "description": "Aporta la autoridad académica, valida el contenido y firma la versión final de la materia.",
+      "color": "#0F766E",
+      "icon": "book",
+      "sort_order": 40
+    },
+    {
+      "key": "content_author",
+      "name": "Autor(a) de contenido",
+      "category": "Contenido académico",
+      "description": "Redacta y estructura el contenido, los guiones y los recursos académicos.",
+      "color": "#0E7490",
+      "icon": "pen",
+      "sort_order": 50
+    },
+    {
+      "key": "instructional_designer",
+      "name": "Diseño instruccional",
+      "category": "Contenido académico",
+      "description": "Traduce el contenido en una experiencia de aprendizaje, módulos, actividades y evaluación.",
+      "color": "#0369A1",
+      "icon": "layout",
+      "sort_order": 60
+    },
+    {
+      "key": "graphic_designer",
+      "name": "Diseño gráfico",
+      "category": "Diseño y recursos",
+      "description": "Produce infografías, tarjetas, portadas y recursos visuales de la materia.",
+      "color": "#DB2777",
+      "icon": "palette",
+      "sort_order": 70
+    },
+    {
+      "key": "ux_ui_designer",
+      "name": "Diseño UX/UI",
+      "category": "Diseño y recursos",
+      "description": "Diseña la experiencia de navegación, las vistas y los componentes de Kairos.",
+      "color": "#BE185D",
+      "icon": "panels",
+      "sort_order": 80
+    },
+    {
+      "key": "multimedia_designer",
+      "name": "Diseño multimedia",
+      "category": "Diseño y recursos",
+      "description": "Integra movimiento, audio, video y recursos interactivos cuando la materia lo requiere.",
+      "color": "#9D174D",
+      "icon": "clapper",
+      "sort_order": 90
+    },
+    {
+      "key": "video_producer",
+      "name": "Producción audiovisual",
+      "category": "Producción audiovisual",
+      "description": "Coordina guiones, grabación, edición, publicación y versiones finales de video.",
+      "color": "#EA580C",
+      "icon": "video",
+      "sort_order": 100
+    },
+    {
+      "key": "video_editor",
+      "name": "Edición de video",
+      "category": "Producción audiovisual",
+      "description": "Edita, corrige y prepara los videos para su publicación en Vimeo y Canvas.",
+      "color": "#C2410C",
+      "icon": "scissors",
+      "sort_order": 110
+    },
+    {
+      "key": "transcriber",
+      "name": "Transcripción y subtitulaje",
+      "category": "Producción audiovisual",
+      "description": "Genera transcripciones, subtítulos y versiones accesibles de los videos.",
+      "color": "#9A3412",
+      "icon": "captions",
+      "sort_order": 120
+    },
+    {
+      "key": "voice_talent",
+      "name": "Voz y locución",
+      "category": "Producción audiovisual",
+      "description": "Presta la voz, conduce o narra los recursos audiovisuales de la materia.",
+      "color": "#7C2D12",
+      "icon": "mic",
+      "sort_order": 130
+    },
+    {
+      "key": "production_assistant",
+      "name": "Asistencia de producción",
+      "category": "Producción audiovisual",
+      "description": "Apoya la coordinación de entregables, transcripciones y seguimiento con el equipo.",
+      "color": "#B45309",
+      "icon": "clipboard",
+      "sort_order": 140
+    },
+    {
+      "key": "web_designer",
+      "name": "Diseño web / Canvas",
+      "category": "Plataforma y calidad",
+      "description": "Integra el contenido en Canvas, construye páginas y cuida la fidelidad de la plantilla.",
+      "color": "#2563EB",
+      "icon": "code",
+      "sort_order": 150
+    },
+    {
+      "key": "h5p_specialist",
+      "name": "Especialista H5P",
+      "category": "Plataforma y calidad",
+      "description": "Crea, publica y verifica los recursos interactivos H5P de la materia.",
+      "color": "#1D4ED8",
+      "icon": "blocks",
+      "sort_order": 160
+    },
+    {
+      "key": "qa_reviewer",
+      "name": "QA de plataforma",
+      "category": "Plataforma y calidad",
+      "description": "Valida estructura, enlaces, medios, tareas, rúbricas y criterios de liberación.",
+      "color": "#1E40AF",
+      "icon": "shield",
+      "sort_order": 170
+    },
+    {
+      "key": "editorial_reviewer",
+      "name": "Corrección de estilo",
+      "category": "Plataforma y calidad",
+      "description": "Revisa redacción, ortografía, acentos, consistencia y claridad editorial.",
+      "color": "#3730A3",
+      "icon": "spell",
+      "sort_order": 180
+    },
+    {
+      "key": "accessibility_reviewer",
+      "name": "Accesibilidad",
+      "category": "Plataforma y calidad",
+      "description": "Revisa alts, contraste, navegación, subtítulos y experiencia con lectores de pantalla.",
+      "color": "#312E81",
+      "icon": "accessibility",
+      "sort_order": 190
+    },
+    {
+      "key": "sysadmin",
+      "name": "Infraestructura / soporte",
+      "category": "Operación",
+      "description": "Opera el servidor, respaldos, despliegues, accesos y continuidad de Kairos.",
+      "color": "#475569",
+      "icon": "server",
+      "sort_order": 200
+    },
+    {
+      "key": "community_manager",
+      "name": "Comunidad y foros",
+      "category": "Operación",
+      "description": "Acompaña Padlet, foros, avisos y la participación de las personas estudiantes.",
+      "color": "#334155",
+      "icon": "messages",
+      "sort_order": 210
+    }
+  ],
+  "people": [
+    {
+      "slug": "emiliano-lopez-meza",
+      "full_name": "Emiliano López Meza",
+      "display_name": "Emiliano López",
+      "title": "Diseño web y plataforma",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Integración Canvas, HTML, H5P y operación de Kairos.",
+      "avatar_color": "#472E67",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "karla-maria-martinez-ramirez",
+      "full_name": "Karla María Martínez Ramírez",
+      "display_name": "Karla María",
+      "title": "Revisión académica y editorial",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Acompañamiento académico, estructura, fines de aprendizaje y criterios editoriales.",
+      "avatar_color": "#0F766E",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "karla-mayte-perez-sosa",
+      "full_name": "Karla Mayte Pérez Sosa",
+      "display_name": "Karla Mayte",
+      "title": "Diseño gráfico",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Recursos visuales, infografías, tarjetas, esquemas y portadas.",
+      "avatar_color": "#DB2777",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "ruben-edel",
+      "full_name": "Rubén Edel",
+      "display_name": "Rubén Edel",
+      "title": "Diseño instruccional y contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Diseño instruccional, redacción de contenido, guiones y estructura de módulos.",
+      "avatar_color": "#0369A1",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "mar-yazareth-diaz-martinez",
+      "full_name": "Mar Yazareth Díaz Martínez",
+      "display_name": "Mar Yazareth",
+      "title": "Producción audiovisual y transcripciones",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Coordinación de videos, transcripciones, subtítulos y entregables audiovisuales.",
+      "avatar_color": "#EA580C",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "maria-del-carmen-lopez-maldonado",
+      "full_name": "Dra. María del Carmen López Maldonado",
+      "display_name": "Dra. María del Carmen",
+      "title": "Experta de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Académica experta de Sentencias relevantes y Jurisprudencia.",
+      "avatar_color": "#1E40AF",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "linda-victoria-amador-castellanos",
+      "full_name": "Linda Victoria Amador Castellanos",
+      "display_name": "Linda Victoria",
+      "title": "Gestión de producción y experta de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Gestora de producción de Derecho constitucional y experta de contenido en dos materias de Legal Tech (fuente: Notion).",
+      "avatar_color": "#B45309",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "adriana-lujambio-godinez",
+      "full_name": "Adriana Lujambio Godinez",
+      "display_name": "Adriana Lujambio",
+      "title": "Diseño instruccional",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Diseño instruccional en materias de Legal Tech y Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#0F766E",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "alejandra-rodriguez-estrada",
+      "full_name": "Alejandra Rodríguez Estrada",
+      "display_name": "Alejandra Rodríguez",
+      "title": "Experta de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experta de contenido en materias de Legal Tech y Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#0369A1",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "alejandra-soto-juarez",
+      "full_name": "Alejandra Soto Juárez",
+      "display_name": "Alejandra Soto",
+      "title": "Experta de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experta de contenido en materias de Legal Tech (fuente: Notion).",
+      "avatar_color": "#7C3AED",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "arianna-rivera-lopez",
+      "full_name": "Arianna Rivera López",
+      "display_name": "Arianna Rivera",
+      "title": "Experta de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experta de contenido en materias de Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#DB2777",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "carlos-escobedo-arriaga",
+      "full_name": "Carlos Escobedo Arriaga",
+      "display_name": "Carlos Escobedo",
+      "title": "Diseño web / Canvas",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Diseño web en materias de Legal Tech (fuente: Notion).",
+      "avatar_color": "#EA580C",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "carlos-martin-gomez-marinero",
+      "full_name": "Carlos Martín Gómez Marinero",
+      "display_name": "Carlos Martín Gómez",
+      "title": "Experto de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experto de contenido en materias de Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#2563EB",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "carlos-ramirez-castaneda",
+      "full_name": "Carlos Ramírez Castañeda",
+      "display_name": "Carlos Ramírez",
+      "title": "Experto de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experto de contenido en materias de Legal Tech (fuente: Notion).",
+      "avatar_color": "#4C1D95",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "clemente-gerardo-ochoa-castillo",
+      "full_name": "Clemente Gerardo Ochoa Castillo",
+      "display_name": "Clemente Ochoa",
+      "title": "Experto de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experto de contenido en materias de Legal Tech (fuente: Notion).",
+      "avatar_color": "#B45309",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "eduardo-garcia-ortiz",
+      "full_name": "Eduardo García Ortiz",
+      "display_name": "Eduardo García",
+      "title": "Experto de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experto de contenido mencionado en el tracker histórico de producción; la tabla de Avances vigente registra a otra persona (fuente: Notion).",
+      "avatar_color": "#BE185D",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "eleonora-moretto-altamirano",
+      "full_name": "Eleonora Moretto Altamirano",
+      "display_name": "Eleonora Moretto",
+      "title": "Experta de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experta de contenido en materias de Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#1E40AF",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "elizabeth-ruiz-ramirez",
+      "full_name": "Elizabeth Ruiz Ramírez",
+      "display_name": "Elizabeth Ruiz",
+      "title": "Experta de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experta de contenido en materias de Legal Tech (fuente: Notion).",
+      "avatar_color": "#15803D",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "enrique-cordova-del-valle",
+      "full_name": "Enrique Córdova del Valle",
+      "display_name": "Enrique Córdova",
+      "title": "Experto de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experto de contenido en materias de Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#9D174D",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "guillermo-carmona-perez",
+      "full_name": "Guillermo Carmona Pérez",
+      "display_name": "Guillermo Carmona",
+      "title": "Experto de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experto de contenido en materias de Legal Tech (fuente: Notion).",
+      "avatar_color": "#0F766E",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "ittan-aguayo-gustin",
+      "full_name": "Ittan Aguayo Gustin",
+      "display_name": "Ittan Aguayo",
+      "title": "Diseño multimedia",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Diseño multimedia en materias de Legal Tech (fuente: Notion).",
+      "avatar_color": "#0369A1",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "jesus-martin-garcia-monroy",
+      "full_name": "Jesús Martín García Monroy",
+      "display_name": "Jesús Martín García",
+      "title": "Experto de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experto de contenido en materias de Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#7C3AED",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "jorge-carlos-perez-cardenas",
+      "full_name": "Jorge Carlos Pérez Cárdenas",
+      "display_name": "Jorge Pérez Cárdenas",
+      "title": "Experto de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experto de contenido en materias de Legal Tech (fuente: Notion).",
+      "avatar_color": "#DB2777",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "jose-guevara",
+      "full_name": "José Guevara",
+      "display_name": "José Guevara",
+      "title": "Experto de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experto de contenido mencionado en el tracker histórico de producción; la tabla de Avances vigente registra a otra persona (fuente: Notion).",
+      "avatar_color": "#EA580C",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "juan-ramon-garcia-feregrino",
+      "full_name": "Juan Ramón García Feregrino",
+      "display_name": "Juan Ramón García",
+      "title": "Experto de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experto de contenido en materias de Legal Tech (fuente: Notion).",
+      "avatar_color": "#2563EB",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "luca-bellani",
+      "full_name": "Luca Bellani",
+      "display_name": "Luca Bellani",
+      "title": "Diseño web / Canvas",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Diseño web de Legal Tech y responsable del programa en el catálogo (fuente: Notion).",
+      "avatar_color": "#4C1D95",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "manlio-fabio-casarin-leon",
+      "full_name": "Manlio Fabio Casarín León",
+      "display_name": "Manlio Casarín",
+      "title": "Experto de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experto de contenido en materias de Legal Tech y Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#B45309",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "manuel-poblete-rios",
+      "full_name": "Manuel Poblete Ríos",
+      "display_name": "Manuel Poblete",
+      "title": "Experto de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experto de contenido en materias de Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#BE185D",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "maria-fernanda-rosado-lara",
+      "full_name": "María Fernanda Rosado Lara",
+      "display_name": "María Fernanda Rosado",
+      "title": "Gestión de proyectos",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Gestora de producción de las materias de Legal Tech (fuente: Notion).",
+      "avatar_color": "#1E40AF",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "maria-fernanda-vazquez-rodriguez",
+      "full_name": "María Fernanda Vázquez Rodríguez",
+      "display_name": "María Fernanda Vázquez",
+      "title": "Diseño gráfico",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Diseño gráfico en materias de Legal Tech y Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#15803D",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "noe-adolfo-riande-juarez",
+      "full_name": "Noé Adolfo Riande Juárez",
+      "display_name": "Noé Riande",
+      "title": "Experto de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experto de contenido en materias de Legal Tech y Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#9D174D",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "oscar-manuel-chavarin-dominguez",
+      "full_name": "Oscar Manuel Chavarín Domínguez",
+      "display_name": "Oscar Chavarín",
+      "title": "Diseño instruccional",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Diseño instruccional en materias de Legal Tech y Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#0F766E",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "raul-antonio-meza-yarmuch",
+      "full_name": "Raul Antonio Meza Yarmuch",
+      "display_name": "Raul Meza",
+      "title": "Diseño gráfico",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Diseño gráfico en materias de Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#0369A1",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "rene-cruz-de-la-lanza",
+      "full_name": "René Cruz de la Lanza",
+      "display_name": "René Cruz",
+      "title": "Diseño multimedia",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Diseño multimedia en materias de Legal Tech (fuente: Notion).",
+      "avatar_color": "#7C3AED",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "roberto-marcos-legaspi-zacatelco",
+      "full_name": "Roberto Marcos Legaspi Zacatelco",
+      "display_name": "Roberto Legaspi",
+      "title": "Diseño instruccional",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Diseño instruccional en materias de Legal Tech y Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#DB2777",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "sergio",
+      "full_name": "Sergio",
+      "display_name": "Sergio",
+      "title": "Diseño gráfico",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Aparece como “S Sergio” en diseño gráfico del tracker de producción; falta confirmar nombre completo (fuente: Notion).",
+      "avatar_color": "#EA580C",
+      "links": {},
+      "user_id": null
+    },
+    {
+      "slug": "shunashi-jazmin-altamirano-pineda",
+      "full_name": "Shunashi Jazmín Altamirano Pineda",
+      "display_name": "Shunashi Altamirano",
+      "title": "Experta de contenido",
+      "email": "",
+      "phone": "",
+      "location": "",
+      "bio": "Experta de contenido en materias de Legal Tech y Derecho constitucional (fuente: Notion).",
+      "avatar_color": "#2563EB",
+      "links": {},
+      "user_id": null
+    }
+  ],
+  "assignments": [
+    {
+      "course_id": 0,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "academic_coordinator",
+      "is_lead": true,
+      "notes": "Equipo base: revisión académica y coordinación.",
+      "sort_order": 30
+    },
+    {
+      "course_id": 0,
+      "person_slug": "ruben-edel",
+      "role_key": "content_author",
+      "is_lead": true,
+      "notes": "Equipo base: redacción de contenido y guiones.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 0,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "ux_ui_designer",
+      "is_lead": true,
+      "notes": "Equipo base: experiencia y componentes de Kairos.",
+      "sort_order": 50
+    },
+    {
+      "course_id": 0,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "video_producer",
+      "is_lead": true,
+      "notes": "Equipo base: producción audiovisual.",
+      "sort_order": 10
+    },
+    {
+      "course_id": 0,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "transcriber",
+      "is_lead": false,
+      "notes": "Equipo base: transcripciones y subtítulos.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 0,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "h5p_specialist",
+      "is_lead": false,
+      "notes": "Equipo base: H5P e interactivos.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 0,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "qa_reviewer",
+      "is_lead": false,
+      "notes": "Equipo base: validación de plataforma.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 0,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "editorial_reviewer",
+      "is_lead": false,
+      "notes": "Equipo base: corrección de estilo y consistencia.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 0,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "sysadmin",
+      "is_lead": false,
+      "notes": "Equipo base: infraestructura y soporte.",
+      "sort_order": 80
+    },
+    {
+      "course_id": 5284,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derechos humanos y su garantía internacional.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5284,
+      "person_slug": "eleonora-moretto-altamirano",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derechos humanos y su garantía internacional.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5284,
+      "person_slug": "adriana-lujambio-godinez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derechos humanos y su garantía internacional.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5284,
+      "person_slug": "sergio",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derechos humanos y su garantía internacional.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5284,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derechos humanos y su garantía internacional.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5284,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derechos humanos y su garantía internacional.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5285,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Control de convencionalidad.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5285,
+      "person_slug": "manuel-poblete-rios",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Control de convencionalidad.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5285,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Control de convencionalidad.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5285,
+      "person_slug": "raul-antonio-meza-yarmuch",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Control de convencionalidad.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5285,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Control de convencionalidad.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5285,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Control de convencionalidad.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5286,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Sentencias relevantes y jurisprudencia.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5286,
+      "person_slug": "maria-del-carmen-lopez-maldonado",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Sentencias relevantes y jurisprudencia.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5286,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Sentencias relevantes y jurisprudencia.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5286,
+      "person_slug": "karla-mayte-perez-sosa",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Sentencias relevantes y jurisprudencia.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5286,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Sentencias relevantes y jurisprudencia.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5286,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Sentencias relevantes y jurisprudencia.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5287,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Teoría de la constitución.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5287,
+      "person_slug": "manlio-fabio-casarin-leon",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Teoría de la constitución.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5287,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Teoría de la constitución.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5287,
+      "person_slug": "raul-antonio-meza-yarmuch",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Teoría de la constitución.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5287,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Teoría de la constitución.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5287,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Teoría de la constitución.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5288,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Deontología constitucional.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5288,
+      "person_slug": "jesus-martin-garcia-monroy",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Deontología constitucional.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5288,
+      "person_slug": "adriana-lujambio-godinez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Deontología constitucional.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5288,
+      "person_slug": "karla-mayte-perez-sosa",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Deontología constitucional.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5288,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Deontología constitucional.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5288,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Deontología constitucional.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5289,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Tecnologías legales inmersivas.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5289,
+      "person_slug": "shunashi-jazmin-altamirano-pineda",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Tecnologías legales inmersivas.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5289,
+      "person_slug": "adriana-lujambio-godinez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Tecnologías legales inmersivas.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5289,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Tecnologías legales inmersivas.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5289,
+      "person_slug": "rene-cruz-de-la-lanza",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Tecnologías legales inmersivas.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5289,
+      "person_slug": "luca-bellani",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Tecnologías legales inmersivas.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5290,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Protección de datos de los clientes.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5290,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Protección de datos de los clientes.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5290,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Protección de datos de los clientes.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5290,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Protección de datos de los clientes.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5290,
+      "person_slug": "rene-cruz-de-la-lanza",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Protección de datos de los clientes.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5290,
+      "person_slug": "luca-bellani",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Protección de datos de los clientes.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5291,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Deontología digital.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5291,
+      "person_slug": "noe-adolfo-riande-juarez",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Deontología digital.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5291,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Deontología digital.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5291,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Deontología digital.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5291,
+      "person_slug": "rene-cruz-de-la-lanza",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Deontología digital.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5291,
+      "person_slug": "luca-bellani",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Deontología digital.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5292,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho corporativo digital.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5292,
+      "person_slug": "alejandra-soto-juarez",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho corporativo digital.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5292,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho corporativo digital.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5292,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho corporativo digital.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5292,
+      "person_slug": "rene-cruz-de-la-lanza",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho corporativo digital.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5292,
+      "person_slug": "luca-bellani",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho corporativo digital.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5293,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derechos digitales.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5293,
+      "person_slug": "noe-adolfo-riande-juarez",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derechos digitales.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5293,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derechos digitales.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5293,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derechos digitales.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5293,
+      "person_slug": "rene-cruz-de-la-lanza",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derechos digitales.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5293,
+      "person_slug": "luca-bellani",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derechos digitales.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5784,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Metodología de la investigación jurídica.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5784,
+      "person_slug": "alejandra-rodriguez-estrada",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Metodología de la investigación jurídica.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5784,
+      "person_slug": "adriana-lujambio-godinez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Metodología de la investigación jurídica.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5784,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Metodología de la investigación jurídica.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5784,
+      "person_slug": "rene-cruz-de-la-lanza",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Metodología de la investigación jurídica.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5784,
+      "person_slug": "luca-bellani",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Metodología de la investigación jurídica.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5787,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Razonamiento y argumentación jurídica.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5787,
+      "person_slug": "noe-adolfo-riande-juarez",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Razonamiento y argumentación jurídica.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5787,
+      "person_slug": "adriana-lujambio-godinez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Razonamiento y argumentación jurídica.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5787,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Razonamiento y argumentación jurídica.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5787,
+      "person_slug": "rene-cruz-de-la-lanza",
+      "role_key": "multimedia_designer",
+      "is_lead": false,
+      "notes": "Notion · Tracker de producción · Razonamiento y argumentación jurídica.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5787,
+      "person_slug": "ittan-aguayo-gustin",
+      "role_key": "multimedia_designer",
+      "is_lead": false,
+      "notes": "Notion · Tracker de producción · Razonamiento y argumentación jurídica.",
+      "sort_order": 91
+    },
+    {
+      "course_id": 5787,
+      "person_slug": "luca-bellani",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Razonamiento y argumentación jurídica.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5788,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Ciberseguridad y Ciberdelincuencia.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5788,
+      "person_slug": "carlos-ramirez-castaneda",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Ciberseguridad y Ciberdelincuencia.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5788,
+      "person_slug": "adriana-lujambio-godinez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Ciberseguridad y Ciberdelincuencia.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5788,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Ciberseguridad y Ciberdelincuencia.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5788,
+      "person_slug": "rene-cruz-de-la-lanza",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Ciberseguridad y Ciberdelincuencia.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5788,
+      "person_slug": "luca-bellani",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Ciberseguridad y Ciberdelincuencia.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5791,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Supremacía constitucional.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5791,
+      "person_slug": "enrique-cordova-del-valle",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Supremacía constitucional.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5791,
+      "person_slug": "adriana-lujambio-godinez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Supremacía constitucional.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5791,
+      "person_slug": "karla-mayte-perez-sosa",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Supremacía constitucional.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5791,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Supremacía constitucional.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5791,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Supremacía constitucional.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5792,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho procesal constitucional.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5792,
+      "person_slug": "manuel-poblete-rios",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho procesal constitucional.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5792,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho procesal constitucional.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5792,
+      "person_slug": "karla-mayte-perez-sosa",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho procesal constitucional.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5792,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho procesal constitucional.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5792,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho procesal constitucional.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5793,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho constitucional global y comparado.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5793,
+      "person_slug": "arianna-rivera-lopez",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho constitucional global y comparado.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5793,
+      "person_slug": "oscar-manuel-chavarin-dominguez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho constitucional global y comparado.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5793,
+      "person_slug": "karla-mayte-perez-sosa",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho constitucional global y comparado.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5793,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho constitucional global y comparado.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5793,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho constitucional global y comparado.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5794,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Justicia alternativa digital.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5794,
+      "person_slug": "elizabeth-ruiz-ramirez",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Justicia alternativa digital.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5794,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Justicia alternativa digital.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5794,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Justicia alternativa digital.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5794,
+      "person_slug": "rene-cruz-de-la-lanza",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Justicia alternativa digital.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5794,
+      "person_slug": "luca-bellani",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Justicia alternativa digital.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5795,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho probatorio digital.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5795,
+      "person_slug": "juan-ramon-garcia-feregrino",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho probatorio digital.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5795,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho probatorio digital.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5795,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho probatorio digital.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5795,
+      "person_slug": "rene-cruz-de-la-lanza",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho probatorio digital.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5795,
+      "person_slug": "luca-bellani",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho probatorio digital.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5796,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Contratos Inteligentes y Cadena de Bloques (Smart Contracts y Blockchain).",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5796,
+      "person_slug": "clemente-gerardo-ochoa-castillo",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Contratos Inteligentes y Cadena de Bloques (Smart Contracts y Blockchain).",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5796,
+      "person_slug": "adriana-lujambio-godinez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Contratos Inteligentes y Cadena de Bloques (Smart Contracts y Blockchain).",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5796,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Contratos Inteligentes y Cadena de Bloques (Smart Contracts y Blockchain).",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5796,
+      "person_slug": "rene-cruz-de-la-lanza",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Contratos Inteligentes y Cadena de Bloques (Smart Contracts y Blockchain).",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5796,
+      "person_slug": "luca-bellani",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Contratos Inteligentes y Cadena de Bloques (Smart Contracts y Blockchain).",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5797,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Emprendimiento Digital y Comercio Electrónico.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5797,
+      "person_slug": "jorge-carlos-perez-cardenas",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Emprendimiento Digital y Comercio Electrónico.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5797,
+      "person_slug": "roberto-marcos-legaspi-zacatelco",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Emprendimiento Digital y Comercio Electrónico.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5797,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Emprendimiento Digital y Comercio Electrónico.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5797,
+      "person_slug": "rene-cruz-de-la-lanza",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Emprendimiento Digital y Comercio Electrónico.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5797,
+      "person_slug": "luca-bellani",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Emprendimiento Digital y Comercio Electrónico.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5798,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Justicia constitucional.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5798,
+      "person_slug": "manuel-poblete-rios",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Justicia constitucional.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5798,
+      "person_slug": "ruben-edel",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Justicia constitucional.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5798,
+      "person_slug": "karla-mayte-perez-sosa",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Justicia constitucional.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5798,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Justicia constitucional.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5798,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Justicia constitucional.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5799,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Nuevas Tecnologías y Derecho Constitucional.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5799,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Nuevas Tecnologías y Derecho Constitucional.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5799,
+      "person_slug": "adriana-lujambio-godinez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Nuevas Tecnologías y Derecho Constitucional.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5799,
+      "person_slug": "karla-mayte-perez-sosa",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Nuevas Tecnologías y Derecho Constitucional.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5799,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Nuevas Tecnologías y Derecho Constitucional.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5799,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Nuevas Tecnologías y Derecho Constitucional.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5800,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Neoconstitucionalismo.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 5800,
+      "person_slug": "manlio-fabio-casarin-leon",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Neoconstitucionalismo. Tabla Avances vigente; el tracker histórico menciona a Dr. Eduardo García Ortiz.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 5800,
+      "person_slug": "roberto-marcos-legaspi-zacatelco",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Neoconstitucionalismo.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 5800,
+      "person_slug": "karla-mayte-perez-sosa",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Neoconstitucionalismo.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 5800,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Neoconstitucionalismo.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 5800,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Neoconstitucionalismo.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 5801,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Normas y Prácticas Constitucionales (Compliance).",
+      "sort_order": 20
+    },
+    {
+      "course_id": 6098,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Inteligencia Artificial Jurídica.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 6098,
+      "person_slug": "elizabeth-ruiz-ramirez",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Inteligencia Artificial Jurídica 1.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 6098,
+      "person_slug": "oscar-manuel-chavarin-dominguez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Inteligencia Artificial Jurídica 1.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 6098,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Inteligencia Artificial Jurídica 1.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 6098,
+      "person_slug": "ittan-aguayo-gustin",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Inteligencia Artificial Jurídica.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 6098,
+      "person_slug": "carlos-escobedo-arriaga",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Inteligencia Artificial Jurídica.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 6099,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho Constitucional Avanzado.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 6099,
+      "person_slug": "maria-del-carmen-lopez-maldonado",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho Constitucional Avanzado.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 6099,
+      "person_slug": "oscar-manuel-chavarin-dominguez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho Constitucional Avanzado.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 6100,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho Probatorio Constitucional.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 6100,
+      "person_slug": "carlos-martin-gomez-marinero",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho Probatorio Constitucional.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 6100,
+      "person_slug": "oscar-manuel-chavarin-dominguez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho Probatorio Constitucional.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 6101,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Justicia transicional.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 6101,
+      "person_slug": "karla-mayte-perez-sosa",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Justicia transicional.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 6102,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Metaconstitucionalidad.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 6102,
+      "person_slug": "enrique-cordova-del-valle",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Metaconstitucionalidad. Tabla Avances vigente; el tracker histórico menciona a Dr. José Guevara.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 6102,
+      "person_slug": "roberto-marcos-legaspi-zacatelco",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Metaconstitucionalidad.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 6102,
+      "person_slug": "karla-mayte-perez-sosa",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Metaconstitucionalidad.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 6102,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Metaconstitucionalidad.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 6102,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Metaconstitucionalidad.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 6103,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Proyecto Aplicativo Integrador.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 6103,
+      "person_slug": "roberto-marcos-legaspi-zacatelco",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Proyecto Aplicativo Integrador.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 6104,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Asistentes Jurídicos Virtuales y Litigio Inteligente.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 6105,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Aspectos legales del cómputo en la nube.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 6105,
+      "person_slug": "carlos-ramirez-castaneda",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Aspectos legales del cómputo en la nube.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 6105,
+      "person_slug": "karla-maria-martinez-ramirez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Aspectos legales del cómputo en la nube.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 6105,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Aspectos legales del cómputo en la nube.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 6105,
+      "person_slug": "ittan-aguayo-gustin",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Aspectos legales del cómputo en la nube.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 6105,
+      "person_slug": "carlos-escobedo-arriaga",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Aspectos legales del cómputo en la nube.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 6106,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho de las Telecomunicaciones.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 6106,
+      "person_slug": "adriana-lujambio-godinez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Derecho de las Telecomunicaciones.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 6106,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho de las Telecomunicaciones.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 6106,
+      "person_slug": "ittan-aguayo-gustin",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho de las Telecomunicaciones.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 6106,
+      "person_slug": "carlos-escobedo-arriaga",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Derecho de las Telecomunicaciones.",
+      "sort_order": 150
+    },
+    {
+      "course_id": 6107,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Normas y Prácticas Digitales (Compliance Digital).",
+      "sort_order": 20
+    },
+    {
+      "course_id": 6107,
+      "person_slug": "juan-ramon-garcia-feregrino",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Normas y Prácticas Digitales (Compliance Digital).",
+      "sort_order": 40
+    },
+    {
+      "course_id": 6107,
+      "person_slug": "roberto-marcos-legaspi-zacatelco",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Normas y Prácticas Digitales (Compliance Digital).",
+      "sort_order": 60
+    },
+    {
+      "course_id": 6108,
+      "person_slug": "maria-fernanda-rosado-lara",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Proyecto Aplicativo Integrador.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 6108,
+      "person_slug": "manlio-fabio-casarin-leon",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Proyecto Aplicativo Integrador.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 6108,
+      "person_slug": "ruben-edel",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Proyecto Aplicativo Integrador.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 6108,
+      "person_slug": "maria-fernanda-vazquez-rodriguez",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Proyecto Aplicativo Integrador.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 6212,
+      "person_slug": "linda-victoria-amador-castellanos",
+      "role_key": "project_manager",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Razonamiento y Argumentación Jurídica.",
+      "sort_order": 20
+    },
+    {
+      "course_id": 6212,
+      "person_slug": "noe-adolfo-riande-juarez",
+      "role_key": "subject_expert",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Razonamiento y Argumentación Jurídica.",
+      "sort_order": 40
+    },
+    {
+      "course_id": 6212,
+      "person_slug": "adriana-lujambio-godinez",
+      "role_key": "instructional_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Razonamiento y Argumentación Jurídica.",
+      "sort_order": 60
+    },
+    {
+      "course_id": 6212,
+      "person_slug": "karla-mayte-perez-sosa",
+      "role_key": "graphic_designer",
+      "is_lead": true,
+      "notes": "Notion · Avances de materias · Razonamiento y Argumentación Jurídica.",
+      "sort_order": 70
+    },
+    {
+      "course_id": 6212,
+      "person_slug": "mar-yazareth-diaz-martinez",
+      "role_key": "multimedia_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Razonamiento y Argumentación Jurídica.",
+      "sort_order": 90
+    },
+    {
+      "course_id": 6212,
+      "person_slug": "emiliano-lopez-meza",
+      "role_key": "web_designer",
+      "is_lead": true,
+      "notes": "Notion · Tracker de producción · Razonamiento y Argumentación Jurídica.",
+      "sort_order": 150
+    }
+  ]
+}
