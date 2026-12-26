@@ -6,7 +6,7 @@ revisión, producción editorial y seguimiento de programas en una SPA de React.
 
 **Demo en vivo:** <https://kairosuax.click>
 
-**Repositorio:** `EmyFox/kairos-web` · **Stack:** React 18 + Vite + Tailwind CSS 4 + Radix UI + Framer Motion + React Router · **Licencia:** uso con permiso (ver [`LICENSE`](LICENSE))
+**Repositorio:** `EmyFox/kairos-web` · **Stack:** React 18 + Vite + Tailwind CSS 4 + Radix UI + Framer Motion + React Router · **Licencia:** no uso — todos los derechos reservados (ver [`LICENSE`](LICENSE))
 
 > Este repositorio contiene **solo el frontend**. La API (`/api/*`), la
 > autenticación, SQLite y la operación viven en un backend privado. El demo en
@@ -115,11 +115,14 @@ consumen `/api/*` necesitan la API de Kairos (privada) para funcionar.
 | [`docs/arquitectura.md`](docs/arquitectura.md) | Rutas, capas, cliente API, autenticación, estado y decisiones |
 | [`SECURITY.md`](SECURITY.md) | Política de seguridad y qué nunca se publica |
 | [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | Dependencias, marcas y atribuciones |
-| [`LICENSE`](LICENSE) | Licencia de uso con permiso |
+| [`LICENSE`](LICENSE) | Licencia de no uso — todos los derechos reservados |
 
 ## Licencia
 
-**Uso con permiso — todos los derechos reservados.** Ver [`LICENSE`](LICENSE).
-El código se publica únicamente para consulta y evaluación de portafolio;
-cualquier uso (comercial, institucional, interno o en producción), copia,
-modificación o distribución requiere autorización previa y por escrito del autor.
+**No uso — todos los derechos reservados.** Ver [`LICENSE`](LICENSE).
+El código se publica únicamente para consulta y evaluación de portafolio.
+**No se concede licencia de uso de ningún tipo:** queda prohibido usar, ejecutar,
+instalar, compilar, desplegar, copiar, reproducir, distribuir, publicar,
+modificar, adaptar o incorporar el proyecto a otros productos o servicios, con o
+sin fines de lucro. Lo único permitido es visualizar el repositorio en GitHub y
+citar su enlace con atribución al autor.

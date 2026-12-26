@@ -98,7 +98,7 @@ export default function CourseCard({
   return (
     <article className={cn("group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface shadow-[0_2px_10px_rgba(53,38,20,0.07)] transition-[border-color,box-shadow,transform] duration-200 hover:-translate-y-1.5 hover:border-brand-200 hover:shadow-[0_16px_38px_rgba(53,38,20,0.16)] motion-reduce:transition-none motion-reduce:hover:translate-y-0 dark:border-line-dark dark:bg-surface-dark dark:hover:border-brand-800", working && "ring-1 ring-amber-300/50 dark:ring-yellow/30")}>
       <div className="relative h-24 overflow-hidden border-b border-line/70 bg-white dark:border-line-dark/70">
-        <CurtainLink to={`/course/${course.id}`} className="block h-full" aria-label={`Abrir ${displayName} en UAX CV`}>
+        <CurtainLink to={`/course/${course.id}`} className="block h-full" aria-label={`Abrir ${displayName} en Kairos`}>
           <CourseCover
             cover={cover}
             presetId={meta?.cover_preset}

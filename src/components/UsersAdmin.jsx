@@ -189,7 +189,7 @@ export default function UsersAdmin() {
       <header className="sticky top-0 z-40 border-b border-line bg-surface/90 backdrop-blur-md dark:border-line-dark dark:bg-surface-dark/90">
         <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4 sm:px-6">
           <Link to="/integracion" aria-label="Volver al catálogo" className="flex h-9 w-9 items-center justify-center rounded-xl border border-line text-ink/70 hover:bg-surface2 dark:border-line-dark dark:text-ink-dark/70 dark:hover:bg-surface2-dark"><ArrowLeft className="h-4 w-4" /></Link>
-          <div><h1 className="font-bold text-ink dark:text-ink-dark">Gestión de usuarios</h1><p className="text-xs text-ink/45 dark:text-ink-dark/45">Accesos, roles y seguridad de UAX CV</p></div>
+          <div><h1 className="font-bold text-ink dark:text-ink-dark">Gestión de usuarios</h1><p className="text-xs text-ink/45 dark:text-ink-dark/45">Accesos, roles y seguridad de Kairos</p></div>
           <span className="ml-auto hidden rounded-full bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700 sm:block dark:bg-brand-950/35 dark:text-brand-300">Sesión: {user.username}</span>
         </div>
       </header>

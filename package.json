@@ -4,6 +4,23 @@
   "version": "1.1.0",
   "description": "Interfaz web de Kairos: visor académico de Canvas para la Universidad Anáhuac Xalapa",
   "license": "UNLICENSED",
+  "homepage": "https://kairosuax.click",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EmyFox/kairos-web.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EmyFox/kairos-web/issues"
+  },
+  "keywords": [
+    "kairos",
+    "canvas-lms",
+    "react",
+    "vite",
+    "tailwindcss",
+    "education",
+    "spa"
+  ],
   "type": "module",
   "engines": {
     "node": ">=20"

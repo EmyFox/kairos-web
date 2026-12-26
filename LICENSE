@@ -1,5 +1,5 @@
-Licencia de uso con permiso — Todos los derechos reservados
-============================================================
+Licencia de no uso — Todos los derechos reservados
+===================================================
 
 Copyright (c) 2026 EmyFox. Todos los derechos reservados.
 
@@ -7,24 +7,22 @@ Este repositorio y todo su contenido —código fuente, documentación, textos,
 diseños, imágenes y recursos— (en adelante, «el Proyecto») son propiedad de su
 autor y se publican únicamente con fines de consulta y evaluación de portafolio.
 
-No se concede ninguna licencia ni derecho de uso. Queda prohibido, sin la
-autorización previa y por escrito del autor:
+NO SE CONCEDE LICENCIA DE USO DE NINGÚN TIPO. Queda prohibido, con o sin fines
+de lucro:
 
-  - usar, ejecutar, copiar, reproducir o distribuir el Proyecto, total o
-    parcialmente, con fines comerciales o en producción;
+  - usar, ejecutar, instalar, compilar o poner en producción el Proyecto;
+  - copiar, reproducir, distribuir, publicar, difundir o ceder el Proyecto,
+    total o parcialmente, por cualquier medio;
   - modificarlo, adaptarlo, traducirlo o crear obras derivadas;
-  - incorporarlo a otros proyectos, productos, servicios o repositorios;
-  - sublicenciarlo, venderlo, alquilarlo o cederlo a terceros;
-  - desplegarlo o publicarlo en internet, redes o medios.
+  - incorporarlo a otros proyectos, productos, servicios, repositorios o
+    sistemas de entrenamiento de modelos;
+  - sublicenciarlo, venderlo, alquilarlo, prestarlo o explotarlo.
 
-Se permite únicamente:
+Lo único permitido es visualizar el repositorio a través de GitHub para
+evaluación personal y citar su enlace con atribución al autor.
 
-  - consultar y clonar el repositorio para lectura y evaluación personal;
-  - citar el enlace al repositorio con atribución al autor.
-
-Cualquier otro uso —incluido el uso interno o comercial por parte de personas,
-empresas, instituciones o entidades públicas— requiere un permiso expreso del
-autor. Para solicitar permiso, escribe a EmyFox en GitHub:
+Cualquier uso no autorizado constituye una infracción de los derechos de autor
+aplicables. Para asuntos de propiedad intelectual, contacta a EmyFox en GitHub:
 https://github.com/EmyFox
 
 El Proyecto se proporciona «TAL CUAL», sin garantía de ningún tipo, expresa o
@@ -34,20 +32,23 @@ licencias y derechos; consulta `THIRD_PARTY_NOTICES.md`.
 
 -------------------------------------------------------------------------------
 
-Use-with-permission license — All rights reserved
+No-use license — All rights reserved
 
 Copyright (c) 2026 EmyFox. All rights reserved.
 
 This repository and all of its contents (the "Project") are the property of
 their author and are published solely for portfolio review and evaluation.
 
-No license or right of use is granted. Without the author's prior written
-permission, you may not use, run, copy, reproduce, distribute, modify, adapt,
-translate, create derivative works from, incorporate into other projects,
-sublicense, sell, deploy or publish the Project, in whole or in part, for any
-commercial or production purpose.
+NO LICENSE OF USE IS GRANTED. With or without commercial purpose, you may not
+use, run, install, compile, deploy, copy, reproduce, distribute, publish, modify,
+adapt, translate, create derivative works from, incorporate into other projects,
+products, services, repositories or model-training systems, sublicense, sell,
+rent, lend or exploit the Project, in whole or in part.
 
-The Project is provided "AS IS", without warranty of any kind. Third-party
-dependencies and trademarks remain under their own rights; see
-`THIRD_PARTY_NOTICES.md`. For permission requests, contact EmyFox on GitHub:
-https://github.com/EmyFox
+The only permitted action is viewing the repository on GitHub for personal
+evaluation and citing its link with attribution to the author.
+
+Any unauthorized use infringes applicable copyright law. The Project is provided
+"AS IS", without warranty of any kind. Third-party dependencies and trademarks
+remain under their own rights; see `THIRD_PARTY_NOTICES.md`. For intellectual
+property matters, contact EmyFox on GitHub: https://github.com/EmyFox
